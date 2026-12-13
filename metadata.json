@@ -1,0 +1,6 @@
+{
+  "name": "Trợ Lý AI Học Tập Thông Minh - Đại học Gia Định",
+  "description": "Ứng dụng trợ lý AI học tập thông minh hỗ trợ sinh viên Đại học Gia Định hỏi đáp kiến thức, giải bài tập từng bước, tóm tắt tài liệu, tạo câu hỏi trắc nghiệm, lập kế hoạch học tập và ôn thi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
